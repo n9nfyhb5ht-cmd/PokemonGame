@@ -25,7 +25,7 @@ void printBoard(struct Player Player1, struct Player Player2);
 void applyDamage(struct Player *attacker,
                  struct Player *defender, int moveIndex);
 
-void round(struct Player *Player1, struct Player *Player2,
+void playRound(struct Player *Player1, struct Player *Player2,
            int roundNumber, struct RoundLog *log);
 
 void game(struct Player *Player1, struct Player *Player2);
